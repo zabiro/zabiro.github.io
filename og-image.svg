@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="60" y="520" width="80" height="4" rx="2" fill="#2563eb"/>
+  <text x="80" y="200" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#3b82f6" font-weight="500">Hola, soy</text>
+  <text x="80" y="270" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="72" fill="#ffffff" font-weight="700">Luciano De Luque</text>
+  <text x="80" y="340" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="36" fill="#2563eb" font-weight="600">Full Stack Developer</text>
+  <text x="80" y="400" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="22" fill="#94a3b8" font-weight="400">Angular · Laravel · .NET · React · Shopify · AI-Assisted Development</text>
+  <text x="80" y="480" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" fill="#64748b" font-weight="400">+6 años de experiencia · +15 proyectos · zabiro.github.io</text>
+</svg>
